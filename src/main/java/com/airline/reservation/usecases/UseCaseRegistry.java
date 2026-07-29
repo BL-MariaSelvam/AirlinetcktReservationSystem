@@ -10,6 +10,7 @@ public class UseCaseRegistry {
         useCases.add("UC1-UserRegistrationandAuthentication");
         useCases.add("UC2-FlightSearchOperations");
         useCases.add("UC3-SeatSelectionandAssignment");
+        useCases.add("UC4-BookingCreationStatePattern");
         return useCases;
     }
 }
