@@ -19,6 +19,7 @@ public class UseCaseRegistry {
         useCases.add("UC10-PriorityBookingQueue");
         useCases.add("UC11-BookingManagerSingleton");
         useCases.add("UC12-BookingNotifications");
+        useCases.add("UC13-BookingReports");
         return useCases;
     }
 }
