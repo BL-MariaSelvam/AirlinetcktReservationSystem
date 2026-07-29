@@ -11,6 +11,7 @@ public class UseCaseRegistry {
         useCases.add("UC2-FlightSearchOperations");
         useCases.add("UC3-SeatSelectionandAssignment");
         useCases.add("UC4-BookingCreationStatePattern");
+        useCases.add("UC5-PaymentMethodsInterfaceImplementation");
         return useCases;
     }
 }
