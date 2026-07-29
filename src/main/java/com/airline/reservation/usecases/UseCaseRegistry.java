@@ -16,6 +16,7 @@ public class UseCaseRegistry {
         useCases.add("UC7-BookingModification");
         useCases.add("UC8-BookingCancellation");
         useCases.add("UC9-AirportManagement");
+        useCases.add("UC10-PriorityBookingQueue");
         return useCases;
     }
 }
