@@ -8,6 +8,7 @@ public class UseCaseRegistry {
         List<String> useCases = new ArrayList<>();
         useCases.add("UC0-ProjectScaffolding");
         useCases.add("UC1-UserRegistrationandAuthentication");
+        useCases.add("UC2-FlightSearchOperations");
         return useCases;
     }
 }
