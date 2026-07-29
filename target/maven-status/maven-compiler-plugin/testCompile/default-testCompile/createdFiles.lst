@@ -1,1 +1,3 @@
 com\airline\reservation\AppTest.class
+com\airline\reservation\flight\FlightSearchServiceTest.class
+com\airline\reservation\user\UserServiceTest.class

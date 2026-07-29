@@ -1,3 +1,7 @@
 C:\Users\maria\source\repos\AirlinetcktReservationSystem\src\main\java\com\airline\reservation\App.java
+C:\Users\maria\source\repos\AirlinetcktReservationSystem\src\main\java\com\airline\reservation\flight\Flight.java
+C:\Users\maria\source\repos\AirlinetcktReservationSystem\src\main\java\com\airline\reservation\flight\FlightSearchService.java
 C:\Users\maria\source\repos\AirlinetcktReservationSystem\src\main\java\com\airline\reservation\usecases\UseCaseDefinition.java
 C:\Users\maria\source\repos\AirlinetcktReservationSystem\src\main\java\com\airline\reservation\usecases\UseCaseRegistry.java
+C:\Users\maria\source\repos\AirlinetcktReservationSystem\src\main\java\com\airline\reservation\user\User.java
+C:\Users\maria\source\repos\AirlinetcktReservationSystem\src\main\java\com\airline\reservation\user\UserService.java

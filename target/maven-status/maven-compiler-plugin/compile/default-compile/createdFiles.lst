@@ -1,3 +1,7 @@
 com\airline\reservation\usecases\UseCaseRegistry.class
+com\airline\reservation\flight\FlightSearchService.class
+com\airline\reservation\flight\Flight.class
+com\airline\reservation\user\UserService.class
 com\airline\reservation\App.class
 com\airline\reservation\usecases\UseCaseDefinition.class
+com\airline\reservation\user\User.class
